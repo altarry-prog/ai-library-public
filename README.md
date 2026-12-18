@@ -4,7 +4,7 @@
 
 - **웹페이지**: https://altarry-prog.github.io/ai-library-public/
 - **마지막 갱신**: 2026-12-18
-- **수집 주기**: 매일 (월요일에는 주간 보고서 추가)
+- **수집 주기**: 매일 한국 시간 05:13 무렵, GitHub Actions로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
