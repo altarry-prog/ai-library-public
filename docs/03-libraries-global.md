@@ -1,0 +1,70 @@
+# 해외 도서관 AI 사례
+
+## 1. 목록·메타데이터 (가장 활발한 분야)
+
+### OCLC (WorldCat 운영)
+
+- 2025.12.8: WorldShare Record Manager와 Connexion에 AI 기능 추가
+- 목록 작성 중 **DDC, LCC 분류번호와 LCSH 주제명**을 AI가 제안
+- 도서관이 어떤 제안을 볼지 설정하고, 사서가 채택 여부를 결정 → 그 결과로 제안 정확도가 다시 높아지는 구조
+- 2026.2.11 목록 커뮤니티 회의에서 "AI를 윤리적이고 효과적으로 쓰기" 패널 진행
+- OCLC는 도서관 가치에 맞춘 **AI 기획 프레임워크**를 제공. "정말 AI가 필요한가, 더 간단한 방법은 없나"를 먼저 묻도록 권장
+
+### 미국 의회도서관(LC)
+
+- 2018년부터 머신러닝·AI 실험
+- 'Exploring Computational Description(ECD)' 프로젝트: AI로 디지털 도서 목록 작성, 저자명 전거(NAF) 제안 시제품
+- 원칙: 사람의 판단과 기계 능력의 균형, 투명성, 직원 업무를 '보강'하는 용도, 보안·개인정보 검토
+- 2025.1부터 AI와 디지털 보존을 잇는 실무단 운영
+
+## 2. 이용자 서비스
+
+### 싱가포르 국가도서관위원회(NLB)
+
+- 'AI for Public Good'(공익을 위한 AI) 정부 방침 아래 2023.12부터 시제품 공개
+- **ChatBook**: 책과 대화하는 챗봇
+- **StoryGen**: 책 속 인물·장르 키워드로 이미지를 만드는 어린이용 서비스. 욕설·노출·폭력·깃발과 상징 필터 적용
+- Accenture와 함께 싱가포르 독립 기록물을 AI 대화로 탐색하는 서비스 구축(검증된 자료에 근거한 답변)
+
+### 대만 국립공공정보도서관
+
+- 사서 같은 AI 안내자 '샤오수(Xiaoshu)' 운영
+- IFLA WLIC 2026(부산) 발표 연구: 이용자가 AI 서비스를 처음 만날 때 어떻게 이해하는지 분석. **대화형 AI 도입은 기술 문제이자 서비스 설계 문제**라는 결론
+
+## 3. 국가도서관 AI 사례집
+
+- 『AI Innovations in Public Services: The Case of National Libraries』(Springer, 2026, 오픈액세스)
+- EU LibrarIN 프로젝트 결과, 국가도서관 AI 프로젝트 12건 심층 사례
+- 이해관계자와 함께 만드는(공동 창조) 도입 과정에 초점
+
+## 4. 전 세계 현황 수치
+
+- 도서관의 67%가 AI를 탐색하거나 도입 중, 33%는 실제 도입 단계
+- 가장 큰 장벽은 예산(62%)
+- 절반 이상이 대규모 재교육이 필요하다고 응답
+(Bibliotheca, 2026.2.19)
+
+## 5. 스마트시티·시민 참여 관점 (국내 연구가 분석한 해외 사례)
+
+- 미국 브로워드카운티도서관, 브루클린공공도서관, 호주 브리즈번·시드니 파라마타도서관
+- 네덜란드 아인트호벤 도서관의 AI 시민숙의 프로그램
+- 결론: 도서관은 지식 취약계층의 포용적 접점, 지역 창조 허브, 시민 비판 역량 교육기관 역할을 함께 맡음
+
+## 출처
+
+- OCLC 보도자료 (2025.12.8): https://www.oclc.org/en/news/releases/2025/20251208-ai-recordmanager-connexion.html
+- OCLC, Libraries and AI: https://www.oclc.org/go/en/publications/libraries-and-ai.html
+- OCLC 목록 커뮤니티 회의 (2026.2): https://www.oclc.org/go/en/events/cataloging-community-meeting/february-2026.html
+- Library of Congress, AI 전략: https://www.loc.gov/digital-strategy/artificial-intelligence/
+- LC Labs, ECD: https://labs.loc.gov/work/experiments/ECD
+- IFLA, LC 목록 AI 실험 결과: https://repository.ifla.org/handle/20.500.14598/6861
+- IFLA, NLB 사례: https://ifla.org/?p=234859
+- Accenture, NLB 사례: https://www.accenture.com/en/case-studies/ai-data/national-library-board
+- IFLA WLIC 2026, 대만 Xiaoshu 연구: https://repository.ifla.org/items/46cfd3ca-f48e-47e3-b7a1-1ad7c6fd163a/full
+- Springer, AI Innovations in Public Services: https://link.springer.com/book/9783032013439
+- Bibliotheca, AI in Libraries (2026.2.19): https://www.bibliotheca.com/?p=114338
+- 한국비블리아학회지 36(4), Public AI 시대 도서관: https://www.accesson.kr/kbiblia/assets/pdf/58028/journal-36-4-403.pdf
+
+## 업데이트 기록
+
+- 2026-12-18: 최초 작성

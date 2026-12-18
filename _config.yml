@@ -1,0 +1,7 @@
+title: "도서관·공공 AI 아카이브"
+description: "국내외 도서관과 공공기관의 AI 정책·도입 사례·연구를 매일 모아 정리합니다."
+theme: jekyll-theme-cayman
+lang: ko
+markdown: kramdown
+exclude:
+  - "*/TEMPLATE.md"
