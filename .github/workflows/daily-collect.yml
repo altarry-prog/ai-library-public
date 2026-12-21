@@ -35,6 +35,8 @@ jobs:
           # Max 플랜 계정: 터미널에서 `claude setup-token`으로 만든 토큰을
           # 저장소 Settings → Secrets and variables → Actions에 CLAUDE_CODE_OAUTH_TOKEN 으로 등록
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          # GitHub 앱 대신 워크플로 기본 토큰 사용 (OIDC 오류 방지)
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           # API 키를 쓰려면 위 줄 대신: anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
           prompt: |
             이 저장소는 매일 자동 수집되는 깃허브 공개 저장소입니다.
