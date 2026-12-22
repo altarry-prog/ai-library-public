@@ -20,6 +20,12 @@
 - 공지: https://www.data4library.kr/noticeV?cn=246
 - 민간 개발자가 먼저 만든 정보나루 MCP 서버도 있습니다: https://github.com/isnow890/data4library-mcp
 
+### 데이터 개방 활용 현황 (2026.12.21 발표)
+
+- 오픈API 6종 활용 신청: 2026년 11월까지 3,548건(2025년 전체 1,081건의 약 3.3배)
+- 공유서재(2026.9 개설): 이틀 만에 내려받기 4,400건 이상, 약 98%가 AI 학습·학술 연구 목적
+- 활용 예: 매일신보 자료를 쓴 게임 '그날의 신문', AI 책 추천 키오스크
+
 ### 그 밖의 AI 프로그램
 
 - 'AI 리터러시 아카데미'(예: AI로 악기 없이 음악 만들기)
@@ -62,7 +68,10 @@
 - 한국비블리아학회지 37(1) 287: https://www.accesson.kr/kbiblia/v.37/1/287/58909
 - 한국도서관·정보학회지 57(3): https://www.accesson.kr/liss/assets/pdf/60108/journal-57-3-341.pdf
 - 한국도서관·정보학회지 57(2): https://www.accesson.kr/liss/assets/pdf/59465/journal-57-2-27.pdf
+- 아시아경제, 국립중앙도서관 데이터 활용 (2026.12.21): https://view.asiae.co.kr/article/2026122113310799012
+- 한국강사신문, 같은 발표 (2026.12.21): https://www.lecturernews.com/news/articleView.html?idxno=215761
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: 국립중앙도서관 데이터 활용 현황 추가

@@ -3,21 +3,17 @@
 국내외 도서관과 공공기관의 AI 정책·도입 사례·연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-library-public/
-- **마지막 갱신**: 2026-12-18
+- **마지막 갱신**: 2026-12-22
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
-- **2026-08-26** [데이터개방] [국립중앙도서관, '도서관 정보나루' MCP 서비스 시작](https://current.ndl.go.jp/car/284026)
-- **2026-08-25** [공공정책] [행정안전부, 'AI 민주정부' 실현 계획 발표 — AI 챔피언 2만 명, 온AI 47개 부처](https://www.kdca.go.kr/bbs/kdca/42/312334/artclView.do)
-- **2026-06-23** [공공정책] [2026 공공 AI 박람회(KPAIX) 개최](https://zdnet.co.kr/view/?no=20260624133707)
-- **2026-02-19** [해외도서관] [Bibliotheca 조사 — 도서관 67% AI 탐색·도입, 최대 장벽은 예산](https://www.bibliotheca.com/?p=114338)
-- **2026-02-13** [공모사업] [과기정통부·NIPA, 2026 공공 AX 프로젝트 공모](https://zdnet.co.kr/view/?no=20260213143737)
-- **2026-02-04** [국내도서관] [국립중앙도서관, 2026 주요업무계획 — AI 적용 원년, AI 리터러시 10개 과정 32회](https://www.nl.go.kr/NL/contents/N50603000000.do?schM=view&id=55239)
-- **2026-01-22** [공공정책] [인공지능 기본법 시행](https://www.samsungsds.com/kr/insights/public-ax-strategy-by-case.html)
-- **2025-12-08** [해외도서관] [OCLC, 목록 작성 시 DDC·LCC·LCSH AI 제안 기능 추가](https://www.oclc.org/en/news/releases/2025/20251208-ai-recordmanager-connexion.html)
+- **2026-12-22** [연구] [Ithaka S+R, 대학 AI 리터러시 교수·학생 면담 보고서 — 정의부터 의견 갈려](https://current.ndl.go.jp/car/288982)
+- **2026-12-21** [데이터개방] [국립중앙도서관 데이터 활용 급증 — 오픈API 신청 3,548건, 지난해의 약 3.3배](https://view.asiae.co.kr/article/2026122113310799012)
+- **2026-12-21** [공공정책] [행안부, AI 행정혁신 우수 지방정부 12곳 선정 — 특별교부세 15억 원](https://www.asiatoday.co.kr/kn/view.php?key=20261221010008788)
+- **2026-12-17** [해외도서관] [일본 야마구치현립도서관, 지역 조사 안내 'AI 사서 SHIORI' 실증 실험](https://current.ndl.go.jp/car/288765)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

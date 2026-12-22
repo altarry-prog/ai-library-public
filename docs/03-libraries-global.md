@@ -31,6 +31,10 @@
 - 사서 같은 AI 안내자 '샤오수(Xiaoshu)' 운영
 - IFLA WLIC 2026(부산) 발표 연구: 이용자가 AI 서비스를 처음 만날 때 어떻게 이해하는지 분석. **대화형 AI 도입은 기술 문제이자 서비스 설계 문제**라는 결론
 
+### 일본 야마구치현립도서관
+
+- 지역 조사 안내 시스템 'AI 사서 SHIORI' 실증 실험(2026.12.14~2027.1.22), 시제품 임시 공개
+
 ## 3. 국가도서관 AI 사례집
 
 - 『AI Innovations in Public Services: The Case of National Libraries』(Springer, 2026, 오픈액세스)
@@ -64,7 +68,9 @@
 - Springer, AI Innovations in Public Services: https://link.springer.com/book/9783032013439
 - Bibliotheca, AI in Libraries (2026.2.19): https://www.bibliotheca.com/?p=114338
 - 한국비블리아학회지 36(4), Public AI 시대 도서관: https://www.accesson.kr/kbiblia/assets/pdf/58028/journal-36-4-403.pdf
+- NDL Current Awareness, 야마구치현립도서관 (2026.12.17): https://current.ndl.go.jp/car/288765
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
+- 2026-12-22: 야마구치현립도서관 AI 사서 실증 추가
