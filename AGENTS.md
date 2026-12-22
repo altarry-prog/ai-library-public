@@ -20,7 +20,7 @@
 5. **정리 문서 갱신**: 중요한 소식(새 모델·정책·사례 등)은 `docs/` 안 맞는 문서의 표나 목록에 반영하고, 그 문서 맨 아래 '업데이트 기록'에 날짜를 적는다.
 6. **README 갱신**: README의 '최근 소식' 구역(`<!-- LATEST:START -->`와 `<!-- LATEST:END -->` 사이)을 최근 7일 소식 최대 10개로 바꾼다. '마지막 갱신' 날짜도 바꾼다.
 7. **월요일이면 주간 보고서**: `reports/weekly/YYYY-Www.md`(ISO 주차)를 `reports/TEMPLATE.md` 형식으로 만들고, README의 '주간 보고서' 목록에 링크를 추가한다.
-8. **커밋**: 직접 하지 않는다. GitHub Actions 워크플로(`.github/workflows/daily-collect.yml`)가 `daily: YYYY-MM-DD 소식 N건` 메시지로 커밋·푸시한다.
+8. **커밋·푸시**: 매일 수집은 Claude 예약 작업 "AI 저장소 4개 매일 수집"이 한다(2026-12-22부터). 수집기가 직접 `git pull --rebase origin main` 뒤 `daily: YYYY-MM-DD 소식 N건`(주간 보고서가 있으면 뒤에 ` + weekly YYYY-Www`)으로 커밋해 main에 push한다. 강제 푸시 금지. 깃허브 Actions로 수동 실행할 때는 워크플로가 커밋하므로 직접 하지 않는다.
 
 ## 품질 원칙
 

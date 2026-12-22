@@ -1,10 +1,8 @@
 name: 매일 자동 수집
 
-# 매일 한국 시간 05:13 에 실행 (GitHub 일정은 UTC 기준, 몇 분~수십 분 늦어질 수 있음)
-# Actions 탭에서 "Run workflow" 버튼으로 바로 실행할 수도 있습니다.
+# 2026-12-22 부터 매일 수집은 Claude 예약 작업이 함(토큰 불필요). 여기 자동 일정은 껐고 수동 실행만 남김
+# 수동 실행은 CLAUDE_CODE_OAUTH_TOKEN 이 등록되어 있어야 됨
 on:
-  schedule:
-    - cron: "13 20 * * *"
   workflow_dispatch:
 
 permissions:
