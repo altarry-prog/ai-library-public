@@ -35,6 +35,10 @@
 
 - 지역 조사 안내 시스템 'AI 사서 SHIORI' 실증 실험(2026.12.14~2027.1.22), 시제품 임시 공개
 
+### 일본 국립대학도서관협회 주고쿠·시코쿠 지구협회
+
+- 문헌 검색 생성형 AI 시험 사용 보고와 이용자 교육 행사(2027.1.22, 오카야마대학 도서관·온라인)
+
 ## 3. 국가도서관 AI 사례집
 
 - 『AI Innovations in Public Services: The Case of National Libraries』(Springer, 2026, 오픈액세스)
@@ -69,8 +73,10 @@
 - Bibliotheca, AI in Libraries (2026.2.19): https://www.bibliotheca.com/?p=114338
 - 한국비블리아학회지 36(4), Public AI 시대 도서관: https://www.accesson.kr/kbiblia/assets/pdf/58028/journal-36-4-403.pdf
 - NDL Current Awareness, 야마구치현립도서관 (2026.12.17): https://current.ndl.go.jp/car/288765
+- 일본 NDL Current Awareness, 일본 국립대학도서관협회 지역 모임, 문헌 검색 생성형 AI와 이용자 교육 행사 예고 (2026.12.17): https://current.ndl.go.jp/car/288769
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 야마구치현립도서관 AI 사서 실증 추가
+- 2026-12-23: 일본 국립대학도서관협회 행사 추가
