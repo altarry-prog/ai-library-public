@@ -16,6 +16,7 @@
 - 'Exploring Computational Description(ECD)' 프로젝트: AI로 디지털 도서 목록 작성, 저자명 전거(NAF) 제안 시제품
 - 원칙: 사람의 판단과 기계 능력의 균형, 투명성, 직원 업무를 '보강'하는 용도, 보안·개인정보 검토
 - 2025.1부터 AI와 디지털 보존을 잇는 실무단 운영
+- 2026.12.23 보도: 금지된 AI 사이트에 민감 자료를 올린 계약직을 해고. 감찰관실은 2027 회계연도에 AI 관리 체계를 평가할 계획
 
 ## 2. 이용자 서비스
 
@@ -74,9 +75,11 @@
 - 한국비블리아학회지 36(4), Public AI 시대 도서관: https://www.accesson.kr/kbiblia/assets/pdf/58028/journal-36-4-403.pdf
 - NDL Current Awareness, 야마구치현립도서관 (2026.12.17): https://current.ndl.go.jp/car/288765
 - 일본 NDL Current Awareness, 일본 국립대학도서관협회 지역 모임, 문헌 검색 생성형 AI와 이용자 교육 행사 예고 (2026.12.17): https://current.ndl.go.jp/car/288769
+- The Washington Sun, 미국 의회도서관 계약직 해고 (2026.12.23): https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired
 
 ## 업데이트 기록
 
 - 2026-12-18: 최초 작성
 - 2026-12-22: 야마구치현립도서관 AI 사서 실증 추가
 - 2026-12-23: 일본 국립대학도서관협회 행사 추가
+- 2026-12-24: 미국 의회도서관 AI 보안 위반 사례 추가
