@@ -3,7 +3,7 @@
 국내외 도서관과 공공기관의 AI 정책·도입 사례·연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-library-public/
-- **마지막 갱신**: 2026-12-24
+- **마지막 갱신**: 2026-12-25
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
@@ -11,15 +11,15 @@
 
 <!-- LATEST:START -->
 - **2026-12-24** [공공정책] [공공 AI, 업무 따라 모델 갈려 — 문서 작성은 외산 90%, 음성·전화는 국산이 다수](https://www.ddaily.co.kr/page/view/2026122413572905065)
+- **2026-12-24** [교육] [일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로](https://current.ndl.go.jp/ca2111)
 - **2026-12-23** [공공정책] [행안부 첫 전수조사 — 공공부문 AI 서비스 1,118개, 절반 이상이 올해 도입](https://www.fnnews.com/news/202612231355073251)
 - **2026-12-23** [교육] [과기정통부, '모두의 AI 성장사다리' 4개월 성과 발표 — 내년 AI 라운지 5곳에서 20곳으로](https://www.epnc.co.kr/news/articleView.html?idxno=411672)
 - **2026-12-23** [해외도서관] [미국 의회도서관, 금지된 AI 사이트에 민감 자료를 올린 계약직 해고](https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired)
+- **2026-12-23** [해외도서관] [미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축](https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration)
+- **2026-12-23** [공공정책] [영국 정부, 공무원 인력계획 발표를 2027년 가을로 연기 — AI 영향 다시 반영](https://www.publictechnology.net/2026/12/23/education-and-skills/government-workforce-plan-pushed-back-to-better-account-for-ai-and-tech-impact/)
 - **2026-12-22** [연구] [Ithaka S+R, 대학 AI 리터러시 교수·학생 면담 보고서 — 정의부터 의견 갈려](https://current.ndl.go.jp/car/288982)
 - **2026-12-22** [교육] [경남대표도서관, 'AI 시대 독서와 사서 역량' 주제로 공공도서관 사서교육 개최](https://www.nuriilbo.com/news/article.html?no=966144)
 - **2026-12-22** [공공정책] [행안부·NIA, 공무원이 직접 만드는 'AI 정부 실험실' 설계 착수 — 내년 예산 330억 원](https://www.ddaily.co.kr/page/view/2026122217473350339)
-- **2026-12-21** [데이터개방] [국립중앙도서관 데이터 활용 급증 — 오픈API 신청 3,548건, 지난해의 약 3.3배](https://view.asiae.co.kr/article/2026122113310799012)
-- **2026-12-21** [공공정책] [행안부, AI 행정혁신 우수 지방정부 12곳 선정 — 특별교부세 15억 원](https://www.asiatoday.co.kr/kn/view.php?key=20261221010008788)
-- **2026-12-21** [국내도서관] [인천 서구도서관, 학교도서관 책 선정 돕는 'AI 수서나래' 안내 챗봇 개통](https://www.kbcs.kr/news/article.html?no=525718)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

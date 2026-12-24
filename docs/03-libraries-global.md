@@ -40,6 +40,16 @@
 
 - 문헌 검색 생성형 AI 시험 사용 보고와 이용자 교육 행사(2027.1.22, 오카야마대학 도서관·온라인)
 
+### 미국 인디애나 사립대 도서관 연합(PALNI)
+
+- 19개 대학이 릴리 재단 지원금 1,250만 달러로 3년간 'AI 준비 도서관' 구축(2026.12.23 발표)
+- 목록 작성 보조, 출처를 밝히는 자연어 검색, 공동 AI 교육과정·인증, 비공개 AI 실험 환경 공유
+
+### 공공도서관의 AI 리터러시 교육 (NDL 학술지 CA2111, 2026.12.24)
+
+- 팔로알토·샌타클래라·오크파크(미국), 토론토(캐나다) 등의 강좌와 상주 전문가 사례 정리
+- 도서관은 AI 이용을 권하기보다 이용자가 스스로 판단하도록 돕고, 'AI 격차'를 줄이는 역할을 맡아야 한다는 관점
+
 ## 3. 국가도서관 AI 사례집
 
 - 『AI Innovations in Public Services: The Case of National Libraries』(Springer, 2026, 오픈액세스)
@@ -76,6 +86,8 @@
 - NDL Current Awareness, 야마구치현립도서관 (2026.12.17): https://current.ndl.go.jp/car/288765
 - 일본 NDL Current Awareness, 일본 국립대학도서관협회 지역 모임, 문헌 검색 생성형 AI와 이용자 교육 행사 예고 (2026.12.17): https://current.ndl.go.jp/car/288769
 - The Washington Sun, 미국 의회도서관 계약직 해고 (2026.12.23): https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired
+- 일본 국립국회도서관 Current Awareness, 일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로 (2026.12.24): https://current.ndl.go.jp/ca2111
+- Bethel University, 미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축 (2026.12.23): https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration
 
 ## 업데이트 기록
 
@@ -83,3 +95,4 @@
 - 2026-12-22: 야마구치현립도서관 AI 사서 실증 추가
 - 2026-12-23: 일본 국립대학도서관협회 행사 추가
 - 2026-12-24: 미국 의회도서관 AI 보안 위반 사례 추가
+- 2026-12-25: PALNI 'AI 준비 도서관', 공공도서관 AI 리터러시 교육 사례 추가
