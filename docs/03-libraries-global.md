@@ -50,6 +50,11 @@
 - 팔로알토·샌타클래라·오크파크(미국), 토론토(캐나다) 등의 강좌와 상주 전문가 사례 정리
 - 도서관은 AI 이용을 권하기보다 이용자가 스스로 판단하도록 돕고, 'AI 격차'를 줄이는 역할을 맡아야 한다는 관점
 
+### 학술 행사·학술지 (2026.12)
+
+- 학술지 ITAL 45권 4호(2026.12.22 공개 소식): 미국 의회도서관 주제명 자동 부여, 사서 주도 AI 개발 사례 등 수록
+- 인도 IIT 카라그푸르 중앙도서관: NDLI와 지능형 디지털 도서관 학술대회 개최(2026.12.25 보도, 250명 이상 참가)
+
 ## 3. 국가도서관 AI 사례집
 
 - 『AI Innovations in Public Services: The Case of National Libraries』(Springer, 2026, 오픈액세스)
@@ -88,6 +93,8 @@
 - The Washington Sun, 미국 의회도서관 계약직 해고 (2026.12.23): https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired
 - 일본 국립국회도서관 Current Awareness, 일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로 (2026.12.24): https://current.ndl.go.jp/ca2111
 - Bethel University, 미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축 (2026.12.23): https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration
+- Library Journal infoDOCKET, 미국 도서관 기술 학술지 ITAL 새 호 — 주제명 자동 부여와 사서 주도 AI 개발 사례 수록 (2026.12.22): https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/
+- Elets digitalLEARNING, 인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가 (2026.12.25): https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library
 
 ## 업데이트 기록
 
@@ -96,3 +103,4 @@
 - 2026-12-23: 일본 국립대학도서관협회 행사 추가
 - 2026-12-24: 미국 의회도서관 AI 보안 위반 사례 추가
 - 2026-12-25: PALNI 'AI 준비 도서관', 공공도서관 AI 리터러시 교육 사례 추가
+- 2026-12-26: ITAL 45권 4호, IIT 카라그푸르 학술대회 추가
