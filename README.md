@@ -12,6 +12,7 @@
 <!-- LATEST:START -->
 - **2026-12-24** [공공정책] [공공 AI, 업무 따라 모델 갈려 — 문서 작성은 외산 90%, 음성·전화는 국산이 다수](https://www.ddaily.co.kr/page/view/2026122413572905065)
 - **2026-12-24** [교육] [일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로](https://current.ndl.go.jp/ca2111)
+- **2026-12-24** [공공정책] [과기정통부, 한강 익수자 구조 돕는 피지컬 AI '풍덩' 시연 — 2027년 2월 운영 시작](https://www.fnnews.com/news/202612241710193287)
 - **2026-12-23** [공공정책] [행안부 첫 전수조사 — 공공부문 AI 서비스 1,118개, 절반 이상이 올해 도입](https://www.fnnews.com/news/202612231355073251)
 - **2026-12-23** [교육] [과기정통부, '모두의 AI 성장사다리' 4개월 성과 발표 — 내년 AI 라운지 5곳에서 20곳으로](https://www.epnc.co.kr/news/articleView.html?idxno=411672)
 - **2026-12-23** [해외도서관] [미국 의회도서관, 금지된 AI 사이트에 민감 자료를 올린 계약직 해고](https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired)
@@ -19,7 +20,6 @@
 - **2026-12-23** [공공정책] [영국 정부, 공무원 인력계획 발표를 2027년 가을로 연기 — AI 영향 다시 반영](https://www.publictechnology.net/2026/12/23/education-and-skills/government-workforce-plan-pushed-back-to-better-account-for-ai-and-tech-impact/)
 - **2026-12-22** [연구] [Ithaka S+R, 대학 AI 리터러시 교수·학생 면담 보고서 — 정의부터 의견 갈려](https://current.ndl.go.jp/car/288982)
 - **2026-12-22** [교육] [경남대표도서관, 'AI 시대 독서와 사서 역량' 주제로 공공도서관 사서교육 개최](https://www.nuriilbo.com/news/article.html?no=966144)
-- **2026-12-22** [공공정책] [행안부·NIA, 공무원이 직접 만드는 'AI 정부 실험실' 설계 착수 — 내년 예산 330억 원](https://www.ddaily.co.kr/page/view/2026122217473350339)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
