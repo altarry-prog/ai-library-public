@@ -19,7 +19,7 @@
 - **2026-12-23** [해외도서관] [미국 의회도서관, 금지된 AI 사이트에 민감 자료를 올린 계약직 해고](https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired)
 - **2026-12-23** [해외도서관] [미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축](https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration)
 - **2026-12-23** [공공정책] [영국 정부, 공무원 인력계획 발표를 2027년 가을로 연기 — AI 영향 다시 반영](https://www.publictechnology.net/2026/12/23/education-and-skills/government-workforce-plan-pushed-back-to-better-account-for-ai-and-tech-impact/)
-- **2026-12-22** [연구] [Ithaka S+R, 대학 AI 리터러시 교수·학생 면담 보고서 — 정의부터 의견 갈려](https://current.ndl.go.jp/car/288982)
+- **2026-12-23** [공공정책] [미국 공공기관 채용에 AI를 쓸 때의 조건 — AI를 안 쓰는 구직자 57.5%는 지원을 꺼려](https://www.route-fifty.com/artificial-intelligence/2026/12/report-ai-tool-address-hiring-snags-public-sector/417953/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
