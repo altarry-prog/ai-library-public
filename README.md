@@ -12,6 +12,7 @@
 <!-- LATEST:START -->
 - **2026-12-25** [해외도서관] [인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가](https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library)
 - **2026-12-25** [공공정책] [인도, 연금 서비스를 한 창구로 — 22개 언어 AI 음성 안내 지원](https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/)
+- **2026-12-25** [공공정책] [우크라이나, 교통 위반 사건 결정문 초안을 쓰는 판사용 AI 시범사업 승인](https://www.kmu.gov.ua/news/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv)
 - **2026-12-24** [공공정책] [공공 AI, 업무 따라 모델 갈려 — 문서 작성은 외산 90%, 음성·전화는 국산이 다수](https://www.ddaily.co.kr/page/view/2026122413572905065)
 - **2026-12-24** [교육] [일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로](https://current.ndl.go.jp/ca2111)
 - **2026-12-24** [공공정책] [과기정통부, 한강 익수자 구조 돕는 피지컬 AI '풍덩' 시연 — 2027년 2월 운영 시작](https://www.fnnews.com/news/202612241710193287)
@@ -19,7 +20,6 @@
 - **2026-12-23** [교육] [과기정통부, '모두의 AI 성장사다리' 4개월 성과 발표 — 내년 AI 라운지 5곳에서 20곳으로](https://www.epnc.co.kr/news/articleView.html?idxno=411672)
 - **2026-12-23** [해외도서관] [미국 의회도서관, 금지된 AI 사이트에 민감 자료를 올린 계약직 해고](https://washingtonsun.com/legal/library-of-congress-ai-contractor-fired)
 - **2026-12-23** [해외도서관] [미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축](https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration)
-- **2026-12-23** [공공정책] [영국 정부, 공무원 인력계획 발표를 2027년 가을로 연기 — AI 영향 다시 반영](https://www.publictechnology.net/2026/12/23/education-and-skills/government-workforce-plan-pushed-back-to-better-account-for-ai-and-tech-impact/)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)

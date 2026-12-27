@@ -55,6 +55,7 @@
 - 미국: 공공 채용에 AI를 쓰는 기관에 지원을 꺼린다는 답이 AI 비사용자 57.5%, 상시 사용자 36.5%(NEOGOV 조사, 934명, 2026.12.23 보도). 보고서는 사용 사실 공개와 사람의 최종 결정을 권고
 - EU: 개인정보보호감독관(EDPS)이 집행위 채용 AI를 점검한 뒤, 담당자가 점수를 무시할 수 있어도 자동 결정에 해당한다고 판단(2026.12.22 공개, 예비 자문)
 - 인도: 연금 통합 누리집 'One Pensioner, One Portal'에 22개 언어 AI 음성 지원(2026.12.25 발표, 2030~31년까지 단계별 구축)
+- 우크라이나: 교통 위반 사건의 결정문 초안을 AI가 쓰고 판사가 최종 결정하는 시범사업 승인(2026.12.25 발표, 시작일 미정)
 
 ## 5. 공모·제안서에 쓸 포인트
 
@@ -89,6 +90,7 @@
 - 한국소통투데이, 행안부 2027년 재난관리 예산 (2026.12.22): https://www.kbcs.kr/news/article.html?no=528433
 - PPC Land, EDPS 채용 AI 샌드박스 보고서 (2026.12.23): https://ppc.land/recruiters-can-ignore-this-eu-hiring-ai-it-still-decides-watchdog-says/
 - Elets eGov, 인도 연금 통합 누리집 (2026.12.26): https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/
+- 우크라이나 정부, 교통 위반 사건 판사용 AI 시범사업 승인 (2026.12.25): https://www.kmu.gov.ua/news/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv
 
 ## 업데이트 기록
 
@@ -98,4 +100,4 @@
 - 2026-12-24: AI 정부 실험실 설계 착수, 영국 부처 사례 추가 / 오후: 공공 AI 업무별 모델 분석 추가
 - 2026-12-25: 영국 공무원 인력계획 연기 추가 / 오후: 익수자 구조 AI '풍덩', 파주도시공사 챗봇 추가
 - 2026-12-26: 2027년 국가 지능정보화 예산 수요예보 추가 / 오후: 미국 공공 채용 AI 조사 추가
-- 2026-12-27: 재난관리 AI 플랫폼 예산, EU 채용 AI 점검, 인도 연금 누리집 추가
+- 2026-12-27: 재난관리 AI 플랫폼 예산, EU 채용 AI 점검, 인도 연금 누리집 추가 / 오후: 우크라이나 판사용 AI 시범사업 추가

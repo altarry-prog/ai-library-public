@@ -67,6 +67,7 @@
 - 가장 큰 장벽은 예산(62%)
 - 절반 이상이 대규모 재교육이 필요하다고 응답
 (Bibliotheca, 2026.2.19)
+- 2025년 학술 논문의 AI 환각 인용 추정치 12만 8,193건(Nature, 2026.12.23). 논문 250만 편의 인용 1억 1,100만 건을 점검한 결과로, 사람의 실수도 섞일 수 있음
 
 ## 5. 스마트시티·시민 참여 관점 (국내 연구가 분석한 해외 사례)
 
@@ -95,6 +96,7 @@
 - Bethel University, 미국 인디애나 사립대 19곳, 1,250만 달러로 'AI 준비 도서관' 공동 구축 (2026.12.23): https://betheluniversity.edu/about/news/ai-ready-library-palni-collaboration
 - Library Journal infoDOCKET, 미국 도서관 기술 학술지 ITAL 새 호 — 주제명 자동 부여와 사서 주도 AI 개발 사례 수록 (2026.12.22): https://www.infodocket.com/2026/12/22/a-new-issue-vol-45-no-4-of-informational-technology-and-libraries-ital-is-now-available-online/
 - Elets digitalLEARNING, 인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가 (2026.12.25): https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library
+- EurekAlert (코넬대 보도자료), Nature 논문, 2025년 학술 논문의 AI 환각 인용을 12만 8,193건으로 추정 (2026.12.23): https://www.eurekalert.org/news-releases/1156524
 
 ## 업데이트 기록
 
@@ -104,3 +106,4 @@
 - 2026-12-24: 미국 의회도서관 AI 보안 위반 사례 추가
 - 2026-12-25: PALNI 'AI 준비 도서관', 공공도서관 AI 리터러시 교육 사례 추가
 - 2026-12-26: ITAL 45권 4호, IIT 카라그푸르 학술대회 추가
+- 2026-12-27: AI 환각 인용 연구 추가
