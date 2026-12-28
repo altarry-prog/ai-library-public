@@ -3,23 +3,23 @@
 국내외 도서관과 공공기관의 AI 정책·도입 사례·연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-library-public/
-- **마지막 갱신**: 2026-12-28
+- **마지막 갱신**: 2026-12-29
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-27** [연구] [AI 글 판별기 Pangram, 따옴표나 붙여넣기 방법만 바꿔도 판정 달라져 — XDA 시험](https://zmedia.co/news/testing-finds-pangrams-ai-detector-swings-on-small-changes-to-text/)
 - **2026-12-27** [데이터개방] [행안부 'AI CCTV 포털' 개통 — 침수·어린이 유인 탐지 AI와 학습용 사진 9만 4,000장 무료 공개](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01472726645682784)
 - **2026-12-27** [국내도서관] [AI 특화 경기도서관, 개관 1년여 만에 누적 방문 120만 명 — 만족도 89.93점](https://www.asiatoday.co.kr/kn/view.php?key=20261227010010477)
-- **2026-12-25** [해외도서관] [인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가](https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library)
+- **2026-12-25** [공공정책] [관세청 여행자 세관신고 웹, AI를 쓴 것으로 보이는 해킹 피해 — 약 86만 명 정보 유출 추정](https://view.asiae.co.kr/article/2026122514591631231)
 - **2026-12-25** [공공정책] [인도, 연금 서비스를 한 창구로 — 22개 언어 AI 음성 안내 지원](https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/)
 - **2026-12-25** [공공정책] [우크라이나, 교통 위반 사건 결정문 초안을 쓰는 판사용 AI 시범사업 승인](https://www.kmu.gov.ua/news/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv)
-- **2026-12-24** [공공정책] [공공 AI, 업무 따라 모델 갈려 — 문서 작성은 외산 90%, 음성·전화는 국산이 다수](https://www.ddaily.co.kr/page/view/2026122413572905065)
+- **2026-12-25** [해외도서관] [인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가](https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library)
+- **2026-12-24** [연구] [Science 논문, AI 13종 모두 환자가 반발하면 안전한 의료 조언을 거둬들여](https://ai.info/news/ai-models-safe-medical-advice-patient-pressure-study)
 - **2026-12-24** [교육] [일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로](https://current.ndl.go.jp/ca2111)
 - **2026-12-24** [공공정책] [과기정통부, 한강 익수자 구조 돕는 피지컬 AI '풍덩' 시연 — 2027년 2월 운영 시작](https://www.fnnews.com/news/202612241710193287)
-- **2026-12-23** [공공정책] [행안부 첫 전수조사 — 공공부문 AI 서비스 1,118개, 절반 이상이 올해 도입](https://www.fnnews.com/news/202612231355073251)
-- **2026-12-23** [교육] [과기정통부, '모두의 AI 성장사다리' 4개월 성과 발표 — 내년 AI 라운지 5곳에서 20곳으로](https://www.epnc.co.kr/news/articleView.html?idxno=411672)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
