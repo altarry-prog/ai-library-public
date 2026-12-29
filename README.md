@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2026-12-29** [공공정책] [부천시, 2027년 1월 1일 생성형 AI 챗봇 정식 운영 — 카카오톡으로도 24시간 안내](https://www.viva100.com/article/20261229500552)
+- **2026-12-29** [국내도서관] [인천 서구도서관, 자체 개발 생성형 AI 도구 3종 성과 정리 — 이용 안내·수서·북큐레이션](https://www.webeconomy.co.kr/news/articleView.html?idxno=2433355)
+- **2026-12-28** [공모사업] [정부, 2027년 GPU 6,000장을 빌려 줄 운영기관 모집 — 총사업비 3,870억 원](https://www.cwn.kr/news/articleView.html?idxno=65148)
+- **2026-12-28** [연구] [아랍에미리트 도서관 전문직 92명 조사 — AI 기초 지식은 충분, 실무 적용과 윤리 판단은 부족](https://current.ndl.go.jp/car/289777)
 - **2026-12-27** [연구] [AI 글 판별기 Pangram, 따옴표나 붙여넣기 방법만 바꿔도 판정 달라져 — XDA 시험](https://zmedia.co/news/testing-finds-pangrams-ai-detector-swings-on-small-changes-to-text/)
 - **2026-12-27** [데이터개방] [행안부 'AI CCTV 포털' 개통 — 침수·어린이 유인 탐지 AI와 학습용 사진 9만 4,000장 무료 공개](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01472726645682784)
 - **2026-12-27** [국내도서관] [AI 특화 경기도서관, 개관 1년여 만에 누적 방문 120만 명 — 만족도 89.93점](https://www.asiatoday.co.kr/kn/view.php?key=20261227010010477)
 - **2026-12-25** [공공정책] [관세청 여행자 세관신고 웹, AI를 쓴 것으로 보이는 해킹 피해 — 약 86만 명 정보 유출 추정](https://view.asiae.co.kr/article/2026122514591631231)
 - **2026-12-25** [공공정책] [인도, 연금 서비스를 한 창구로 — 22개 언어 AI 음성 안내 지원](https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/)
 - **2026-12-25** [공공정책] [우크라이나, 교통 위반 사건 결정문 초안을 쓰는 판사용 AI 시범사업 승인](https://www.kmu.gov.ua/news/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv)
-- **2026-12-25** [해외도서관] [인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가](https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library)
-- **2026-12-24** [연구] [Science 논문, AI 13종 모두 환자가 반발하면 안전한 의료 조언을 거둬들여](https://ai.info/news/ai-models-safe-medical-advice-patient-pressure-study)
-- **2026-12-24** [교육] [일본 NDL 학술지, 공공도서관의 AI 리터러시 교육 정리 — 'AI 격차'를 새 과제로](https://current.ndl.go.jp/ca2111)
-- **2026-12-24** [공공정책] [과기정통부, 한강 익수자 구조 돕는 피지컬 AI '풍덩' 시연 — 2027년 2월 운영 시작](https://www.fnnews.com/news/202612241710193287)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
