@@ -61,6 +61,8 @@
 - 인도: 연금 통합 누리집 'One Pensioner, One Portal'에 22개 언어 AI 음성 지원(2026.12.25 발표, 2030~31년까지 단계별 구축)
 - 우크라이나: 교통 위반 사건의 결정문 초안을 AI가 쓰고 판사가 최종 결정하는 시범사업 승인(2026.12.25 발표, 시작일 미정)
 - 미국: 정부 포털 America.gov 챗봇에서 결혼 뒤 이름 변경 처리 시작(21개 주, 2026.12.22 보도). 2027년 여름까지 50개 주 확대 계획
+- 홍콩: AI 전담팀이 13개 부서의 개선 사업 30건을 지원하고 약 20건을 운영 중(2026.12.27, 정부 발표)
+- 인도 트리푸라주: Google·IIT 마드라스와 공립학교 AI 교사 연수·학생 보충 수업 시작, 90일 뒤 점검(2026.12.29)
 
 ## 5. 공모·제안서에 쓸 포인트
 
@@ -100,6 +102,8 @@
 - Fast Company, America.gov 이름 변경 챗봇 (2026.12.22): https://www.fastcompany.com/91657792/a-new-america-gov-feature-lets-you-change-your-name-with-a-chatbot
 - 아시아경제, 관세청 세관신고 웹 해킹 (2026.12.25): https://view.asiae.co.kr/article/2026122514591631231
 - CWN뉴스, GPU 6,000장 운영기관 모집 (2026.12.28): https://www.cwn.kr/news/articleView.html?idxno=65148
+- 홍콩 정부 뉴스, AI 개선 사업 30건 (2026.12.27): https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html
+- Analytics India Magazine, 트리푸라주 학교 AI 교육 (2026.12.29): https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools
 - 브릿지경제, 부천시 생성형 AI 챗봇 (2026.12.29): https://www.viva100.com/article/20261229500552
 
 ## 업데이트 기록
@@ -113,3 +117,4 @@
 - 2026-12-27: 재난관리 AI 플랫폼 예산, EU 채용 AI 점검, 인도 연금 누리집 추가 / 오후: 우크라이나 판사용 AI 시범사업 추가
 - 2026-12-28: 행안부 AI CCTV 포털, 미국 America.gov 이름 변경 챗봇 추가
 - 2026-12-29: 관세청 세관신고 웹 해킹 추가 / 오후: GPU 6,000장 운영기관 모집, 부천시 챗봇 추가
+- 2026-12-30: 홍콩 AI 개선 사업, 인도 트리푸라주 학교 AI 교육 추가

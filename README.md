@@ -3,23 +3,23 @@
 국내외 도서관과 공공기관의 AI 정책·도입 사례·연구를 매일 모아 정리합니다.
 
 - **웹페이지**: https://altarry-prog.github.io/ai-library-public/
-- **마지막 갱신**: 2026-12-29
+- **마지막 갱신**: 2026-12-30
 - **수집 주기**: 매일 두 번(한국 시간 오전 06:43·오후 16:43 무렵 시작), Claude 예약 작업으로 자동 실행 (월요일에는 주간 보고서 추가)
 - **수집 규칙**: [AGENTS.md](AGENTS.md)
 
 ## 최근 소식
 
 <!-- LATEST:START -->
-- **2026-12-29** [공공정책] [부천시, 2027년 1월 1일 생성형 AI 챗봇 정식 운영 — 카카오톡으로도 24시간 안내](https://www.viva100.com/article/20261229500552)
+- **2026-12-29** [교육] [인도 트리푸라주, Google·IIT 마드라스와 공립학교 AI 교육 시작 — 교사 연수부터, 90일 뒤 확대 여부 판단](https://analyticsindiamag.com/ai-news/tripura-partners-with-google-and-iit-madras-to-bring-ai-into-schools)
 - **2026-12-29** [국내도서관] [인천 서구도서관, 자체 개발 생성형 AI 도구 3종 성과 정리 — 이용 안내·수서·북큐레이션](https://www.webeconomy.co.kr/news/articleView.html?idxno=2433355)
-- **2026-12-28** [공모사업] [정부, 2027년 GPU 6,000장을 빌려 줄 운영기관 모집 — 총사업비 3,870억 원](https://www.cwn.kr/news/articleView.html?idxno=65148)
+- **2026-12-29** [공공정책] [부천시, 2027년 1월 1일 생성형 AI 챗봇 정식 운영 — 카카오톡으로도 24시간 안내](https://www.viva100.com/article/20261229500552)
+- **2026-12-28** [국내도서관] [용인 신봉도서관 개관 — 웹툰 창작과 AI 체험 프로그램 운영 계획](https://view.asiae.co.kr/article/2026122819111717900)
 - **2026-12-28** [연구] [아랍에미리트 도서관 전문직 92명 조사 — AI 기초 지식은 충분, 실무 적용과 윤리 판단은 부족](https://current.ndl.go.jp/car/289777)
+- **2026-12-28** [공모사업] [정부, 2027년 GPU 6,000장을 빌려 줄 운영기관 모집 — 총사업비 3,870억 원](https://www.cwn.kr/news/articleView.html?idxno=65148)
+- **2026-12-27** [공공정책] [홍콩 정부, 13개 부서에서 AI 개선 사업 30건 추진 — 약 20건은 이미 운영](https://www.news.gov.hk/eng/2026/12/20261227/20261227_121904_148.html)
 - **2026-12-27** [연구] [AI 글 판별기 Pangram, 따옴표나 붙여넣기 방법만 바꿔도 판정 달라져 — XDA 시험](https://zmedia.co/news/testing-finds-pangrams-ai-detector-swings-on-small-changes-to-text/)
-- **2026-12-27** [데이터개방] [행안부 'AI CCTV 포털' 개통 — 침수·어린이 유인 탐지 AI와 학습용 사진 9만 4,000장 무료 공개](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01472726645682784)
 - **2026-12-27** [국내도서관] [AI 특화 경기도서관, 개관 1년여 만에 누적 방문 120만 명 — 만족도 89.93점](https://www.asiatoday.co.kr/kn/view.php?key=20261227010010477)
-- **2026-12-25** [공공정책] [관세청 여행자 세관신고 웹, AI를 쓴 것으로 보이는 해킹 피해 — 약 86만 명 정보 유출 추정](https://view.asiae.co.kr/article/2026122514591631231)
-- **2026-12-25** [공공정책] [인도, 연금 서비스를 한 창구로 — 22개 언어 AI 음성 안내 지원](https://egov.eletsonline.com/2026/12/one-pensioner-one-portal-ai/)
-- **2026-12-25** [공공정책] [우크라이나, 교통 위반 사건 결정문 초안을 쓰는 판사용 AI 시범사업 승인](https://www.kmu.gov.ua/news/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv)
+- **2026-12-27** [데이터개방] [행안부 'AI CCTV 포털' 개통 — 침수·어린이 유인 탐지 AI와 학습용 사진 9만 4,000장 무료 공개](https://edaily.co.kr/News/Read?mediaCodeNo=257&newsId=01472726645682784)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
