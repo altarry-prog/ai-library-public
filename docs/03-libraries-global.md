@@ -55,6 +55,7 @@
 - 학술지 ITAL 45권 4호(2026.12.22 공개 소식): 미국 의회도서관 주제명 자동 부여, 사서 주도 AI 개발 사례 등 수록
 - 인도 IIT 카라그푸르 중앙도서관: NDLI와 지능형 디지털 도서관 학술대회 개최(2026.12.25 보도, 250명 이상 참가)
 - Learned Publishing 논문(2026.12.28): 대형 학술 출판사 8곳의 생성형 AI 전략 분석. 대화형 AI가 학술 자료의 다음 유통 통로가 될 수 있다고 봄(초록 기준)
+- 인도 전문도서관협회 IASLIC 제31회 전국 세미나(2026.12.28~30, 부바네스와르): 윤리적인 AI 도입과 포용적인 서비스로 도서관을 새로 만들자는 논의
 
 ## 3. 국가도서관 AI 사례집
 
@@ -99,6 +100,7 @@
 - Elets digitalLEARNING, 인도 IIT 카라그푸르 도서관, '지능형 디지털 도서관' 전국 학술대회 개최 — 250명 넘게 참가 (2026.12.25): https://digitallearning.eletsonline.com/2026/12/iit-kharagpur-smart-digital-library
 - EurekAlert (코넬대 보도자료), Nature 논문, 2025년 학술 논문의 AI 환각 인용을 12만 8,193건으로 추정 (2026.12.23): https://www.eurekalert.org/news-releases/1156524
 - infoDOCKET, 학술 출판사 생성형 AI 분석 논문 (2026.12.29): https://www.infodocket.com/2026/12/29/new-journal-article-the-role-of-generative-artificial-intelligence-in-scholarly-publishing-and-communication-an-analysis-of-leading-academic-publishers/
+- UNI, IASLIC 전국 세미나 (2026.12.29): https://www.uniindia.com/east-india/tech-odisha-ai-iaslic/293186
 
 ## 업데이트 기록
 
@@ -110,3 +112,4 @@
 - 2026-12-26: ITAL 45권 4호, IIT 카라그푸르 학술대회 추가
 - 2026-12-27: AI 환각 인용 연구 추가
 - 2026-12-30: 학술 출판사 생성형 AI 분석 논문 추가
+- 2026-12-31: 인도 IASLIC 세미나 추가
