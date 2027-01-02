@@ -10,16 +10,16 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [공공정책] [인도 텔랑가나 고등법원 "공무원은 재산권·벌칙 판단을 AI에 맡기지 말라" — AI로 쓴 토지 명령 취소](https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-bars-officials-from-using-ai-to-decide-property-legal-rights-2019256)
 - **2027-01-01** [교육] [광명시장 신년사 — 시 전역에서 시민 AI 교육 시작, AI교육센터 조성 추진](https://www.newspim.com/news/view/20270101000137)
 - **2027-01-01** [공공정책] [군포시장 신년사 — 누리집에서 24시간 쓰는 AI 행정비서 도입 계획](https://www.viva100.com/article/20270101500117)
 - **2027-01-01** [교육] [인천시교육감 신년사 — 읽기·걷기·쓰기 교육을 '읽걷쓰AI'로 넓히고 AI 격차 줄이기](https://www.1gan.co.kr/news/articleView.html?idxno=439285)
+- **2026-12-31** [공모사업] [과기정통부, 첨단 GPU 3,072장을 쓸 산·학·연 과제 공모 — 대학·연구기관은 무료, 1월 31일 마감](https://zdnet.co.kr/view/?no=20261231175124)
 - **2026-12-31** [데이터개방] [국방부, 민간 기업·연구자에게 '국방데이터 카탈로그' 공개 — 2027년 달라지는 국방 정책](https://www.aitimes.kr/news/articleView.html?idxno=43511)
 - **2026-12-31** [국내도서관] [국립중앙도서관, AI로 대량 제작한 것으로 의심되는 책의 도서번호(ISBN) 전수조사 착수](https://biz.heraldcorp.com/article/10985390)
 - **2026-12-31** [공공정책] [비고스, 지자체·공공기관용 생성형 AI 서비스 '참AI' 1월 1일 출시](https://www.newspim.com/news/view/20261231000124)
 - **2026-12-31** [공공정책] [[새해 달라지는 것] 정부, 2027년 'AI 민생 10대 프로젝트' 차례로 시행 — 공공 위험 현장에 AI 로봇 약 1,400대](https://www.fnnews.com/news/202612310312546279)
 - **2026-12-31** [데이터개방] [문체부, AI 학습용 문화데이터 약 90만 건 개방 — 국립세종도서관 정책자료·질의응답 포함](https://www.ddaily.co.kr/page/view/2026123110242419952)
-- **2026-12-30** [공공정책] [교육부·문체부, 2027~2031년 인문학 진흥계획 확정 — 인문학 바탕 AI 윤리교육과 '독서교육 집중 학년' 포함](https://www.lecturernews.com/news/articleView.html?idxno=216152)
-- **2026-12-30** [국내도서관] [울산 북구 중앙도서관, 그림책 읽어 주는 AI 로봇 '루카' 2대 도입 — 2027년 1월 2일부터](https://www.joongdo.co.kr/web/view.php?key=20261230010010197)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
