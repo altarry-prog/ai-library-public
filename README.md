@@ -10,6 +10,8 @@
 ## 최근 소식
 
 <!-- LATEST:START -->
+- **2027-01-01** [공공정책] [미국 일리노이주, 학교 관리자가 AI로 교사를 평가하지 못하게 하는 법(SB 2909) 안내 — 새해 시행 법 정리 보도](https://shawlocal.com/news/2027/01/01/ai-regulations-consumer-measures-among-new-2027-laws)
+- **2027-01-01** [교육] [충남교육감 신년사 — 충남형 소버린 AI '우리 아이 AI 선생님' 추진, 교사에게 고성능 AI 지원](https://www.naewoeilbo.com/news/articleView.html?idxno=2488840)
 - **2027-01-01** [공공정책] [인도 텔랑가나 고등법원 "공무원은 재산권·벌칙 판단을 AI에 맡기지 말라" — AI로 쓴 토지 명령 취소](https://www.deccanchronicle.com/southern-states/telangana/telangana-hc-bars-officials-from-using-ai-to-decide-property-legal-rights-2019256)
 - **2027-01-01** [교육] [광명시장 신년사 — 시 전역에서 시민 AI 교육 시작, AI교육센터 조성 추진](https://www.newspim.com/news/view/20270101000137)
 - **2027-01-01** [공공정책] [군포시장 신년사 — 누리집에서 24시간 쓰는 AI 행정비서 도입 계획](https://www.viva100.com/article/20270101500117)
@@ -18,8 +20,6 @@
 - **2026-12-31** [데이터개방] [국방부, 민간 기업·연구자에게 '국방데이터 카탈로그' 공개 — 2027년 달라지는 국방 정책](https://www.aitimes.kr/news/articleView.html?idxno=43511)
 - **2026-12-31** [국내도서관] [국립중앙도서관, AI로 대량 제작한 것으로 의심되는 책의 도서번호(ISBN) 전수조사 착수](https://biz.heraldcorp.com/article/10985390)
 - **2026-12-31** [공공정책] [비고스, 지자체·공공기관용 생성형 AI 서비스 '참AI' 1월 1일 출시](https://www.newspim.com/news/view/20261231000124)
-- **2026-12-31** [공공정책] [[새해 달라지는 것] 정부, 2027년 'AI 민생 10대 프로젝트' 차례로 시행 — 공공 위험 현장에 AI 로봇 약 1,400대](https://www.fnnews.com/news/202612310312546279)
-- **2026-12-31** [데이터개방] [문체부, AI 학습용 문화데이터 약 90만 건 개방 — 국립세종도서관 정책자료·질의응답 포함](https://www.ddaily.co.kr/page/view/2026123110242419952)
 <!-- LATEST:END -->
 
 전체 목록: [data/items.jsonl](data/items.jsonl) · 날짜별 소식: [news](news/)
